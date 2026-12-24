@@ -195,6 +195,11 @@
   resolved "https://registry.yarnpkg.com/@textlint/ast-node-types/-/ast-node-types-15.8.0.tgz#8454e68b08ff356557da72b1e17f6e9ee786869f"
   integrity sha512-5CiH9COYmovWmExQgs7763DzX6Gy9zjkjJ7JxCC95wyTcjwQn/8poNF6fv3qzRlmx8CRRde8DHr9FcgAAiPzgw==
 
+"@textlint/ast-node-types@16.2.0":
+  version "16.2.0"
+  resolved "https://registry.yarnpkg.com/@textlint/ast-node-types/-/ast-node-types-16.2.0.tgz#ba95764eaead4c132bf32939528b2f683ebc2de7"
+  integrity sha512-SOkoIGK/JHX76CE9QbOubbiVJyFtgM/iMdPhlXVkv9q6f5nClULZ3MLC/Zinp7nwFHy1WLDGNQcLoE+n8dXxNw==
+
 "@textlint/ast-node-types@^13.4.1":
   version "13.4.1"
   resolved "https://registry.yarnpkg.com/@textlint/ast-node-types/-/ast-node-types-13.4.1.tgz#00424f7b9bc6fe15cf6a78468ffe1e5d1adce5b2"
@@ -344,6 +349,13 @@
     structured-source "^4.0.0"
     unified "^9.2.2"
 
+"@textlint/markdown-to-ast@16.2.0":
+  version "16.2.0"
+  resolved "https://registry.yarnpkg.com/@textlint/markdown-to-ast/-/markdown-to-ast-16.2.0.tgz#2b169e705c5492fdf08d3006fd9151da157a9c96"
+  integrity sha512-TS2tJTPb4EDiatzjlfbl70LSX+FzqbII4yjGHGrp3v4hRSHwA6aBnumrDiH3fDJFND1HYBdojcQzphuX4N8svA==
+  dependencies:
+    "@textlint/ast-node-types" "16.2.0"
+
 "@textlint/markdown-to-ast@^13.4.1":
   version "13.4.1"
   resolved "https://registry.yarnpkg.com/@textlint/markdown-to-ast/-/markdown-to-ast-13.4.1.tgz#63f1f87fb059c083c13a434f7117aca786867835"
@@ -434,6 +446,14 @@
     "@textlint/markdown-to-ast" "15.8.0"
     "@textlint/types" "15.8.0"
 
+"@textlint/textlint-plugin-markdown@16.2.0":
+  version "16.2.0"
+  resolved "https://registry.yarnpkg.com/@textlint/textlint-plugin-markdown/-/textlint-plugin-markdown-16.2.0.tgz#f9c6108bd4c50136849e2a1ca29b9feb0de5f693"
+  integrity sha512-xKGwy8c0JnamQPAnhNEf/fG8mU4/KszBV9HRcMEERjoptA9Q4bKM3f9LxORMTRWiWUIzHPkmUHfQaKWpR1hGPQ==
+  dependencies:
+    "@textlint/markdown-to-ast" "16.2.0"
+    "@textlint/types" "16.2.0"
+
 "@textlint/textlint-plugin-markdown@^13.4.1":
   version "13.4.1"
   resolved "https://registry.yarnpkg.com/@textlint/textlint-plugin-markdown/-/textlint-plugin-markdown-13.4.1.tgz#8e1c78c4b5b501bf7e2def6c7d1cbd12a3a8436f"
@@ -462,6 +482,13 @@
   integrity sha512-Anhc6y5736YIsvqae0U6k0YmB2M/QVHkEeOv2aydAn/WIkdI69dCOiDbe3/+RagS3qstFTSFWJzNRA2lUjv19w==
   dependencies:
     "@textlint/ast-node-types" "15.8.0"
+
+"@textlint/types@16.2.0":
+  version "16.2.0"
+  resolved "https://registry.yarnpkg.com/@textlint/types/-/types-16.2.0.tgz#229f396278a59a9a86458d9cff84b0227dae62e9"
+  integrity sha512-KPnxoNKS74oQ2OEi05d6G7gpw+iodOwbT8DaVNr+X68SncK4cWKJHtqyegbjxxcJulxN2RIRt8kqBmGAMlGmzA==
+  dependencies:
+    "@textlint/ast-node-types" "16.2.0"
 
 "@textlint/types@^1.5.5":
   version "1.5.5"
